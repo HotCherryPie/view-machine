@@ -3,7 +3,6 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "packageManager": "npm@11.11.0",
   "engines": {
     "node": ">=24.14.1"
   },
@@ -15,7 +14,7 @@
     },
     "packageManager": {
       "name": "npm",
-      "version": ">=11.11.0",
+      "version": ">=11.13.0",
       "onFail": "error"
     }
   },
@@ -29,22 +28,20 @@
     "@:nolyfill": "npx nolyfill"
   },
   "dependencies": {
-    "@vueuse/core": "~14.2.1",
-    "dompurify": "~3.3.3",
-    "type-fest": "~5.5.0",
-    "vue": "~3.5.32",
-    "vue-component-type-helpers": "~3.2.6",
-    "vue-router": "~4.6.4"
+    "@vueuse/core": "~14.3.0",
+    "type-fest": "~5.6.0",
+    "vue": "~3.5.35",
+    "vue-component-type-helpers": "~3.2.6"
   },
   "devDependencies": {
-    "@my/configs.js": "git+https://github.com/HotCherryPie/configs.js.git#semver:v0.0.0-alpha-16",
-    "@my/utils.css": "git+https://github.com/HotCherryPie/utils.css.git#semver:v0.0.0-alpha-6",
-    "@types/node": "~24.12.2",
+    "@my/configs.js": "git+https://github.com/HotCherryPie/configs.js.git#semver:v0.0.0-alpha-18",
+    "@my/utils.css": "git+https://github.com/HotCherryPie/utils.css.git#semver:v0.0.0-alpha-7",
+    "@types/node": "~24.12.4",
     "@vitejs/plugin-vue": "~6.0.4",
     "eslint": "~9.39.4",
     "prettier": "~3.8.1",
     "typescript": "~6.0.2",
-    "vite": "8.0.8",
+    "vite": "8.0.14",
     "vue-tsc": "~3.2.6"
   },
   "overrides": {
