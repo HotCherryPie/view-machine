@@ -31,16 +31,21 @@
   "dependencies": {
     "@vueuse/core": "~14.3.0",
     "type-fest": "~5.7.0",
-    "vue": "~3.5.39",
     "vue-component-type-helpers": "~3.3.5"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
   },
   "devDependencies": {
     "@my/configs.js": "github:HotCherryPie/configs.js#v0.0.0-alpha-20",
     "@my/utils.css": "github:HotCherryPie/utils.css#v0.0.0-alpha-7",
+    "@tsdown/css": "~0.22.3",
     "@types/node": "~24.13.2",
     "@vitejs/plugin-vue": "~6.0.7",
+    "tsdown": "~0.22.3",
     "typescript": "~6.0.3",
     "vite": "8.1.0",
+    "vue": "~3.5.39",
     "vue-tsc": "~3.3.5"
   }
 }

@@ -35,7 +35,13 @@
   "eslint.runtime": "node",
 
   "cSpell.language": "en-001",
-  "cSpell.words": ["browserslistrc", "nolyfill", "sonarjs", "vueuse"],
+  "cSpell.words": [
+    "browserslistrc",
+    "lightningcss",
+    "nolyfill",
+    "sonarjs",
+    "vueuse"
+  ],
 
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
