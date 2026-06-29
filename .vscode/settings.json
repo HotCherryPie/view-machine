@@ -3,6 +3,7 @@
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "always",
     "source.fixAll.stylelint": "always"
+    // "source.fixAll.prettier": "always"
   },
 
   "files.eol": "\n",
@@ -18,7 +19,13 @@
   "js/ts.tsdk.path": "node_modules/typescript/lib",
   "js/ts.tsdk.promptToUseWorkspaceVersion": true,
 
-  "css.validate": false,
+  // "git.branchProtection": ["master"],
+
+  "json.schemaDownload.trustedDomains": {
+    "https://nodejs.org/docs/": true
+  },
+
+  "npm.scriptRunner": "npm",
 
   "prettier.enable": true,
   "prettier.useEditorConfig": false,
@@ -27,8 +34,8 @@
   "eslint.format.enable": true,
   "eslint.runtime": "node",
 
-  "cSpell.language": "en",
-  "cSpell.words": ["vueuse"],
+  "cSpell.language": "en-001",
+  "cSpell.words": ["browserslistrc", "nolyfill", "sonarjs", "vueuse"],
 
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
