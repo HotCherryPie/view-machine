@@ -2,5 +2,6 @@
 .idea
 *.local
 *.log
+desktop.ini
 dist
 node_modules

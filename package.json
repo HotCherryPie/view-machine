@@ -29,18 +29,22 @@
     "@:nolyfill": "npx nolyfill"
   },
   "dependencies": {
-    "@vueuse/core": "~14.3.0",
-    "type-fest": "~5.7.0",
-    "vue": "~3.5.39",
-    "vue-component-type-helpers": "~3.3.5"
+    "@vueuse/core": "~14.4.0",
+    "type-fest": "~5.8.0",
+    "vue-component-type-helpers": "~3.3.9"
   },
   "devDependencies": {
     "@my/configs.js": "github:HotCherryPie/configs.js#v0.0.0-alpha-20",
     "@my/utils.css": "github:HotCherryPie/utils.css#v0.0.0-alpha-7",
-    "@types/node": "~24.13.2",
-    "@vitejs/plugin-vue": "~6.0.7",
+    "@types/node": "~26.2.0",
+    "@vitejs/plugin-vue": "~6.0.8",
+    "rolldown": "~1.2.3",
     "typescript": "~6.0.3",
-    "vite": "8.1.0",
-    "vue-tsc": "~3.3.5"
+    "vite": "8.2.1",
+    "vue": "~3.5.41",
+    "vue-tsc": "~3.3.9"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
   }
 }

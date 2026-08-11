@@ -3,12 +3,7 @@
     "@my/configs.js/tsconfig.base.json",
     "@my/configs.js/tsconfig.base.node@24.json"
   ],
-  "include": [
-    "**/eslint.config.*",
-    "**/prettier.config.*",
-    "**/vite.config.*",
-    "**/tsdown.config.*"
-  ],
+  "include": ["**/eslint.config.*", "**/prettier.config.*", "**/vite.config.*"],
 
   "compilerOptions": {
     // Without this `*.tsbuildinfo` file will be created on project root.
